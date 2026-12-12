@@ -1,0 +1,9 @@
+# 会盟 · 组合风险评估 huimeng-risk
+
+> 可摘录定义（quotable）：会盟 · 组合风险评估 huimeng-risk 是 tanbopiao 保存网络的自有作品，跨机构智能体部署的组合风险评估标准库：诸侯各守其约（局部安全评估），会盟立约合而治之（组合评估）。纯 Python 标准库，零依赖。。对齐收编网络装修标准并持续维护。
+
+## About
+
+- Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+- Maintainer site: [huodouai.com](https://huodouai.com)
+- 跨机构智能体部署的组合风险评估标准库：诸侯各守其约（局部安全评估），会盟立约合而治之（组合评估）。纯 Python 标准库，零依赖。
